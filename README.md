@@ -72,8 +72,13 @@ This repository contains code developed as part of a doctoral research project f
 The code was used to obtain the results reported in the following published research article. 
 **If you use this code in your research, please cite the original article:**
 
-Karabenli, L. B., & Altunay, S. A. (2026). The cut-off point estimation for piecewise function-based growth model. *Journal of Applied Statistics*, 1–17. https://doi.org/10.1080/02664763.2025.2611294
+Karabenli, L. B., & Altunay, S. A. (2026). The cut-off point estimation for piecewise function-based growth model. Journal of Applied Statistics, 53(14), 2784–2800. https://doi.org/10.1080/02664763.2025.2611294
 
+### Free Access to the Published Article
 
-**Keywords:** Growth Models, Exponential Growth Model, Gompertz Model, Logistic Model, Cumulative Mortality, Change-Point Detection,
+Readers without institutional or subscription-based access can read the published article using the following free ePrint link (limited to 50 accesses):
+
+**[Read the Full Article – Free Access](https://www.tandfonline.com/eprint/YQPXSDRKMEGGMZNW4Y5J/full?target=10.1080/02664763.2025.2611294)**
+
+**Keywords:** Growth Models, Exponential Model, Gompertz Model, Logistic Model, Cumulative Mortality, 
 Cut-Off Point Estimation, Piecewise Growth Modeling, R Programming.
