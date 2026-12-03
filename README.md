@@ -58,17 +58,13 @@ install.packages(c("minpack.lm", "readxl"))
 ## Data Availability
 
 The dataset analyzed in this study was obtained from the publicly available [**TURCOVID19**](https://turcovid19.com) repository.
-
 The original dataset is distributed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)** license.
-
 We gratefully acknowledge the availability of this open data source, which made the analysis presented in this study possible.
-
 Please refer to the original data source for further information regarding data access and licensing conditions.
 
 ## Citation
 
 This repository contains code developed as part of a doctoral research project focusing on growth modeling and cut-off point analysis.
-
 The code was used to obtain the results reported in the following published research article. 
 **If you use this code in your research, please cite the original article:**
 
